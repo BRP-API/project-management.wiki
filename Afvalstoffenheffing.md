@@ -1,0 +1,1 @@
+Notificatie van alle personen die in Den Haag worden geboren en die in Den Haag komen wonen. Deze personen kennen wij nog niet, maar hebben wij nodig voor het bepalen van het tarief van de afvalstoffenheffing.
