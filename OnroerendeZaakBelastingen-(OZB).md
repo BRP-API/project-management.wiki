@@ -67,6 +67,12 @@ Dit event vindt plaats aan het begin van de jaarlijkse waarderingscyclus, waarin
 Dit event treedt op wanneer de jaarlijkse waarderingscyclus is voltooid. Het bevat de einddatum en een samenvatting van de resultaten. 
 De belastingplichtige wordt bepaald op het moment dat de aanslagen worden gemaakt (1 februari met peildatum 1 januari)
 
+**11.   Belastingschuld ingevorderd**
+
+Gebeurtenissen die van invloed zijn op ‘invorderen’ belastingaanslag:
+* Een notificatie als een belastingschuldige verhuist, want dan weet belastingzaken waar ze moeten invorderen, verhuizen. 
+* Een notificatie als een belastingschuldige overlijdt, want dan moet de tenaamstelling worden aangepast en onderzoeken wie de erven zijn
+* Een notificatie als het adres van een Belastingschuldige in onderzoek wordt genomen, want dan moeten we de invordering (tijdelijk) stoppen. _Waarom is dat?_ Een notificatie van een onderzoek is niet nodig bij Haagse inwoners, belanghebbenden en gemachtigden, want uit ervaring blijkt dat een adresonderzoek nauwelijks gevolgen heeft voor de belastingplicht. Het controleren van een mogelijk effect op de belastingplicht weegt daarom niet af tegen de enkele correctie die na dit onderzoek moet worden uitgevoerd.
 
 
 
