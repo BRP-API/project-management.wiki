@@ -3,7 +3,7 @@ Voor een gemeentelijk OZB zijn er verschillende belangrijke domeinevents die je 
 **1.	OnroerendeZaakGeregistreerd**
 
 Dit event wordt gegenereerd wanneer een nieuw onroerend goed wordt geregistreerd in het systeem. Het bevat informatie zoals het adres, de eigenaar, en de registratiedatum.
-Van de eigenaar wordt het BSN geregistreerd (of het RSIN/KVK nummer voor NNP). Van iedere zakelijk gerechtigde wordt bijgehouden wat het adres is. De zakelijk gerechtigde die in DH woont krijgt de aanslag. Verhuisbewegingen kunnen ervoor zorgen dat je belastingplichtig wordt, daarom willen we graag alle verhuisbewegingen weten van alle zakelijk gerechtigde, zodat we de juiste belastingplichtige kunnen bepalen. 
+Van de eigenaar wordt het BSN geregistreerd (of het RSIN/KVK nummer voor NNP). Van iedere zakelijk gerechtigde wordt bijgehouden wat het adres is, en willen we alle verhuizingen weten. De zakelijk gerechtigde die in DH woont krijgt de aanslag. Verhuisbewegingen kunnen ervoor zorgen dat je belastingplichtig wordt, daarom willen we graag alle verhuisbewegingen weten van alle zakelijk gerechtigde, zodat we de juiste belastingplichtige kunnen bepalen. 
 De gemeente Den Haag stuurt ongeveer 300.000 aanslagen uit in januari.
 
 **2.	WaarderingAfgerond**
