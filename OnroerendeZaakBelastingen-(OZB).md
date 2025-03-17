@@ -16,8 +16,9 @@ Dit event wordt gegenereerd wanneer een WOZ-beschikking is opgesteld. Het bevat 
 * a)	Wanneer er sprake is van meer dan één eigenaar moet de belastingplichtige worden bepaald. Dat is in Den Haag degene die in Den Haag woont, en vervolgens de oudste eigenaar
 * b)	Wij willen overlijden van zakelijk gerechtigden weten. Bij overlijden van de eigenaar gaat de beschikking naar de erven. Hierbij wordt direct de tenaamstelling gewijzigd, EN wordt de tariefstelling  afvalstoffenheffing gewijzigd (zie deel 2 afvalstoffen). _Vraag: als de belastingplichtige overlijdt, wordt dan eerst gekeken of er ook een andere eigenaar is (die dan de belastingplichtige wordt?__
 * c)	Belastingplichtige verhuist uit gemeente: belastingplichtige opnieuw bepalen
-* d)	Belastingplichtige wijzigt aanschrijfwijze (triggert geen proces, alleen om te zorgen dat men direct na wijziging goed wordt aangeschreven als men nog in het invorderingsproces zit. Als je al betaald hebt, krijg je pas volgend jaar een aanslag met de juiste naam)
-* e)	Belastingplichtige wijzigt geheimhouding: dan wordt geen n.a.w. vermeld bij de invordering (exacte motivatie).
+* d)    Belastingplichtige verhuist binnen de gemeente: nieuw adres opnemen tbv beschikking
+* e)	Belastingplichtige wijzigt aanschrijfwijze (triggert geen proces, alleen om te zorgen dat men direct na wijziging goed wordt aangeschreven als men nog in het invorderingsproces zit. Als je al betaald hebt, krijg je pas volgend jaar een aanslag met de juiste naam)
+* f)	Belastingplichtige wijzigt geheimhouding: dan wordt geen n.a.w. vermeld bij de invordering (exacte motivatie).
 _Wat is deze motivatie precies?  Naast Naam, voorletters, voorvoegsels, adellijke titel predicaat en geslachtsaanduiding wordt verstrekt._
 
 
