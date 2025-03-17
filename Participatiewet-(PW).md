@@ -62,17 +62,6 @@ Gebeurtenis dat uitkering wordt aangepast vanwege een wijziging in de omstandigh
 * Vertrek Client uit gemeente: uitkering stopt
 * Client verhuist naar ander adres binnen de gemeente
 * De bewoning van het verblijfsadres van client verandert: kostendeler of partner overlijdt of verhuist in of uit. Voor de Bijstand is samenwonen met broer of zus hetzelfde als samenwonen met partner. 1. 1. * Eerste kind wordt geboren
-* Jongste kind wordt 18: alleenstaande ouder wordt alleenstaande, uitkering wordt aangepast
-* Inwonend kind wordt 27: kind wordt kostendeler, uitkering wordt aangepast
-* Huwelijk partnerschap client wordt aangegaan of beëindigd: uitkering wordt mogelijk aangepast
-* Client of partner bereikt de AOW leeftijd: de uitkering stopt
-* Rechtmatig verblijf voor client verandert: uitkering stopt. Bij geen Nederlandse nationaliteit graag een signaal dat de verblijfstitel wordt verlengd, of verlenging is aangevraagd en het besluit nog niet genomen is.
-*  Rechtmatig verblijf voor de partner verandert: uitkering verandert. Bij geen Nederlandse nationaliteit graag een signaal dat de verblijfstitel wordt verlengd, of verlenging is aangevraagd en het besluit nog niet genomen is.
-* Familierelatie verandert (familierechtelijke betrekkingen kinderen, echtscheiding, huwelijk of partnerschap, overlijden partner en kinderen):  uitkering mogelijk aangepast
-* Overlijden client, uitkering stopt of wordt aangepast (partner)
-* Vertrek Client uit gemeente: uitkering stopt
-* Client verhuist naar ander adres binnen de gemeente
-* De bewoning van het verblijfsadres van client verandert: kostendeler of partner overlijdt of verhuist in of uit. Voor de Bijstand is samenwonen met broer of zus hetzelfde als samenwonen met partner.
 
 **8.	StatusOntvangerAangepast**
 
