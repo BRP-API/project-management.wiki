@@ -38,7 +38,7 @@ Vanaf nu worden alle verhuisbewegingen bijgehouden van alle belanghebbenden, wan
 - belastingplichtige die bezwaar heeft gemaakt
 - andere belanghebbende die bezwaar hebben gemaakt
 Deze personen kunnen ook in de RNI staan ingeschreven.
-_Vraag: de uitspraak gaat alleen naar de personen die bezwaar hebben gemaakt. Andere belanghebbenden worden hiervan niet op de hoogte gesteld?_
+
 
 Bij de afvalstoffenheffing is dit allemaal anders, omdat dat een gemeentelijke verordening is.
 
