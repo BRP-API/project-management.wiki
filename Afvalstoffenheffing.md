@@ -7,3 +7,5 @@
 * alle overlijdens binnen Den Haag
 
 Gebruikersbelastingen: WOZ waarde, OZB, OZB gebruikersbelasting en Afvalstoffenheffing
+
+Invorderen: zie OZB
