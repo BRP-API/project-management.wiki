@@ -5,3 +5,5 @@
 3. Voorts van alle gevolgde personen:
 * alle verhuizingen binnen en uit Den Haag, omdat het per object het juiste aantal personen wilt weten voor de berekening van de afvalstoffenheffing.
 * alle overlijdens binnen Den Haag
+
+Gebruikersbelastingen: WOZ waarde, OZB, OZB gebruikersbelasting en Afvalstoffenheffing
