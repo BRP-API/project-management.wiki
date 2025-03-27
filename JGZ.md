@@ -12,6 +12,7 @@ Roos Brummel accountmanager team jeugd. Roos.Brummel@topicus.nl
 via inschrijving gemeente, tot mensen die uit het buitenland komen, soms via de ambassade COA's. Van ieder kind wordt een dossier aangemaakt. 
 
 **DossierAangelegd**
+
 Van alle kinderen wordt een dossier aangemaakt.
 Alle kinderen die in Den Haag worden geboren en in Den Haag wonen.
 Alle kinderen onder de 18 die in DH komen wonen
@@ -28,18 +29,24 @@ Voor het dossier is nodig:
 * ouders, want zij hebben recht op gezondheidsinformatie van het kind, ook al heeft men geen gezag.
 
 **teamGekoppeld**
+
 kinderen van 0-4 worden aan een team gekoppeld van 0-4 op eenn CJG locatie (op basis leeftijd en van postcode kind)
 4-12 worden aan een JGZ team gekoppeld van 4-12 op een CJG locatie (op basis leeftijd en postcode kind)
 12-18 wordt gekoppeld aan een team VO (voortgezet onderwijs). Ook kinderen die niet naar school gaan worden gekoppeld aan een JGZ team op basis van postcode.
 
 **dossierGewijzigd**
+
 Er moeten notificaties komen van: 
 * overlijden kind (leidt tot (afhankelijk van de relatie met JGZ): gesprek aanbieden, kaartje, archivering dossier)
 * verhuizing buiten de regio (andere JGZ organisatie, leidt tot overdracht (indien gevraagd), vervolgens archivering van dossier)
 * wijziging familierechtelijke betrekking ouders (om te bepalen wie er recht heeft op informatie over het kind)
 * wijziging van het gezag (ivm de beslissingsbevoegdheid over het kind in gezondheidskwesties vaccinaties of gegevens van het kind gedeeld mogen worden met RIVM, school, of dat gegevens mogen worden opgevraagd bij school).
 
+Toevoeging Jeugdzorg Nederland: 
+Verder leggen wij juridische relaties in ons cliëntregistratiesysteem vast met een begin en einddatum. Om de actuele gezagsrelatie te kunnen verwerken in ons systeem hebben we dus een begindatum en een (fictieve) einddatum nodig.
+
 **dossierGearchiveerd**
+
 als het kind 19 wordt en niet meer op school zit, wordt het dossier gearchiveerd.
 kind die nog een vaccinatieschema moet afmaken. Er moet nog een een bepaalde tijd zitten tussen de vaccinaties, zodat het kind ouder kan zijn. Bijvoorbeeld kinderen uit het buitenland. Dan laten we een dossier open. 
 
