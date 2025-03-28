@@ -25,7 +25,7 @@ Vanaf het moment dat het clientdossier is aangemaakt worden de volgende _verande
 * Verhuizing buiten de gemeente (behandeling melding stopt), 
 * verhuizing binnen de gemeente 
 * gezag
-* curatele
+* curatele, bewindvoering
 1. Medebewoners 
 * overlijden
 * Uitverhuizing van medebewoners en inverhuizing van nieuwe medebewoners op “eigen” adressen, niet op verzorgingstehuizen en daklozenadressen (Spui 70, Fruitweg)
