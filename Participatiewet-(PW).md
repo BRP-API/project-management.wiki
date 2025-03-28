@@ -34,6 +34,7 @@ Van wie wil ik gegevens verwerken, en wie wil volgen?
 Vanaf het moment dat een aanvraag is goedgekeurd willen we een signaal krijgen van:
 * A. een wijziging in de familierechtelijke betrekkingen van client, partner, en kinderen op het adres OF waarvoor kinderbijslag wordt ontvangen. Gezag is niet van belang
 * B. iedere wijziging in de woonsituatie op het adres van aanvrager, nadat er onderzoek heeft plaatsgevonden dat er kostendelers zijn op het adres.
+* wijziging in bewindvoering
 
 **4.	AanvraagAfgekeurd** 
 
