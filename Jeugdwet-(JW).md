@@ -9,6 +9,7 @@ _Startpunt rechtstreeks via de gemeente_
 Ontvangen en registreren van de aanmelding, bevestigen van ontvangst aan de aanvrager (Ouder/verzorger/minderjarige) Vanaf 12 jaar moet de jeugdige meetekenen en vanaf 16 moet de jeugdige zelf aanvragen. Als de jeugdige 18 wordt is er sprake van overgang naar de WMO, maar Jeugdzorg kan worden verlengd tot 23. 
 
 Alle volgende wijzigingen van jeugdige zijn vanaf nu relevant: verhuizing, overlijden, gezagswijziging, inschrijving in BRP vanuit RNI (geprivilegieerden/AZC kindjes) en geboorte van een kind van jeugdige. Binnengemeentelijke verhuizing is ook relevant omdat de uitvoering door 2 verschillende samenwerkingsverbanden wordt uitgevoerd (op postcode). Dit laatste is dus mogelijk specifiek voor de gemeente Den Haag.
+Ook verhuizing van of naar briefadres (van w naar B en omgekeerd). Actie Berend navragen waarom?
 
 
 **Intakegesprek gepland**
@@ -21,7 +22,8 @@ gezag (want toestemming nodig van alle gezaghouders)
 BSN
 verblijf bij ouders ja/nee, 
 welke ouders wonen op het verblijfadres, 
-gemeente van het laatste adres waarop de jeugdige bij ouders woonden (omdat dit gemeente is die financieel verantwoordelijk is voor de kosten) In het 
+gemeente van het laatste adres waarop de jeugdige bij ouders woonden (omdat dit gemeente is die financieel verantwoordelijk is voor de kosten) 
+Huisgenoten op het adres/ relaties die voor het gezin relevant zijn indien het om een gezinsplan gaat of tijdens de hulpverlening voor jeugd. 
 
 
 **Beoordeling uitgevoerd:**
