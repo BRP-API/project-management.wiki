@@ -5,7 +5,7 @@ Jeugd Bescherming Tafel (JBT)
 
 **melding gedaan**
 
-Politie heeft melding gedaan, naar Jeugdhulp, organisatie Kracht en organisatie Rondom Jou. Zij bieden de basishulp, huiselijk geweld en opvoedvragen. 
+Politie heeft melding gedaan, naar Jeugdhulp, organisatie Kracht en organisatie Rondom Jou. Zij bieden de basishulp bij bijvoorbeeld huiselijk geweld en opvoedvragen. 
 
 OF: persoonsgerichte aanpak (PGA) daarin zitten partijen aan tafel. Aanmeldingen komen ook via de politie, speciale risicogroep die met regelmaat multidisciplinair worden besproken.
 
