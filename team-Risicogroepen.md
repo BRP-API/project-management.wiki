@@ -3,7 +3,7 @@ Daklozenloket en beschermd wonen (in app met WMO)
 Regieteams risicogroepen (Bregje)
 Jeugd Bescherming Tafel (JBT)
 
-**melding gedaan **
+**melding gedaan**
 
 Politie heeft melding gedaan, naar Jeugdhulp, organisatie Kracht en organisatie Rondom Jou. Zij bieden de basishulp, huiselijk geweld en opvoedvragen. 
 
