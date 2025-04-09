@@ -30,7 +30,7 @@ Er zijn doelen afgesproken met een maatwerk traject deze doelen te realiseren, b
 
 **dossier gesloten**
 
-sommige gaan de deur uit als we alle doelen bereikt hebben, 80% bereikt is, soms lukt het niet.
+Sommigen gaan de deur uit als we alle doelen bereikt hebben, sommigen als 80% bereikt is, soms lukt het niet.
 Sinds team bestaat 2017 is er sprake van max 20% tot 40% recidive. 
 
 
