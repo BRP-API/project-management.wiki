@@ -21,7 +21,7 @@ De gemeente registreert de grafrechten in het administratiesysteem, dat de factu
 Wordt de factuur niet betaald, dan wordt het graf ontbonden (zie grafrecht beeindigd). Overledene blijft 10 jaar begraven, maar gemeente wordt eigenaar)
 Voormalig rechthebbende krijgt bericht van onteigening.
 
-**Overdracht grafrecht aangevraagd **
+**Overdracht grafrecht aangevraagd**
 
 De huidige rechthebbende wil de grafrechten overdragen. De rechthebbende dient een verzoek tot overdracht in. De gemeente verwerkt de overdracht en registreert de nieuwe rechthebbende.
 Van de nieuwe rechthebbende wordt belanghebbende, oude rechthebbende wordt als belanghebbende afgevoerd. Van de nieuwe rechthebbende worden de gegevens overgedragen.
