@@ -1,8 +1,8 @@
 KD+ van Topicus. De JGZ organisatie in Den Haag valt onder de gemeente Den Haag. Meestal valt het onder de GGD.
 Nu: handmatige koppeling competent. Doel: automatische koppelen van BRP API: XL T shirt size vanwege de kosten. Zodat kan worden gecontroleerd of een kind een dossier heeft. Zodat men niet (incorrect) zelf overlijden hoeven door te voeren, en geen kinderen verwisseld worden. Of een tweede dossier voor hetzelfde kind wordt aangemaakt. Gebeurt!!!
 
-KD+ nieuwe: preventus KD+ is een nieuwe versie van KD+. Hier wel koppeling?
-Roos Brummel accountmanager team jeugd. Roos.Brummel@topicus.nl 
+KD+ nieuwe: preventus KD+ is een nieuwe versie van KD+. 
+
 
 0-18 jaar
 0-4 Consulatatiebureau (ook (CJG)
